@@ -12,7 +12,7 @@
 
 - 🌱 I’m currently learning **Flutter & DepOps**
 
-- 👨‍💻 All of my projects are available at [https://portfolio-website-tawny-three-92.vercel.app/](https://portfolio-website-tawny-three-92.vercel.app/)
+- 👨‍💻 All of my projects are available at [Portfolio](https://portfolio-website-tawny-three-92.vercel.app/)
 
 - 💬 Ask me about **MERN Stack, JS, MySQL, Gen AI & Web Developement.**
 
