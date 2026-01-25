@@ -1,5 +1,5 @@
-<img width="1536" height="1024" alt="2431990a-3b47-49c6-a63a-6dc9fca72a76" src="https://github.com/user-attachments/assets/ba26b348-0505-42c4-9e53-363a538d0fa6" />
 <h1 align="center">Hi 👋, I'm Yashaswini Uddavolu</h1>
+<img width="1536" height="1024" alt="2431990a-3b47-49c6-a63a-6dc9fca72a76" src="https://github.com/user-attachments/assets/ba26b348-0505-42c4-9e53-363a538d0fa6" />
 <h3 align="center">A passionate frontend developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yashaswiniuddavolu&label=Profile%20views&color=0e75b6&style=flat" alt="yashaswiniuddavolu" /> </p>
